@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShreeAaejiiSweets | Premium Indian Mithai & Ghee Sweets</title>
+    <meta name="description" content="Experience the royal taste of premium Indian sweets crafted with pure desi ghee and legacy recipes. Hygienic, fresh, and mouth-watering mithai for every celebration.">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        saffron: {
+                            50: '#fffdf0',
+                            100: '#fefcd8',
+                            200: '#fef7a7',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                            700: '#B45309',
+                            800: '#92400E',
+                        },
+                        maroon: {
+                            50: '#fff5f5',
+                            100: '#fed7d7',
+                            200: '#feb2b2',
+                            600: '#b91c1c',
+                            700: '#991b1b',
+                            800: '#7f1d1d',
+                            900: '#5C0612',
+                            950: '#3B0209',
+                        },
+                        charcoal: {
+                            800: '#1F2937',
+                            900: '#111827',
+                            950: '#0B0F19',
+                        },
+                        cream: {
+                            50: '#FFFDF9',
+                            100: '#FAF6F0',
+                            200: '#F3EDE2',
+                            300: '#E6DAC7',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cinzel', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'spin-slow': 'spin-slow 20s linear infinite',
+                        'pulse-slow': 'pulse-slow 3s ease-in-out infinite',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        'spin-slow': {
+                            '0%': { transform: 'rotate(0deg)' },
+                            '100%': { transform: 'rotate(360deg)' },
+                        },
+                        'pulse-slow': {
+                            '0%, 100%': { opacity: 1, transform: 'scale(1)' },
+                            '50%': { opacity: 0.9, transform: 'scale(1.03)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: 0, transform: 'translateY(20px)' },
+                            '100%': { opacity: 1, transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Styling for Premium Aesthetics -->
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #FAF6F0;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #D97706;
+            border-radius: 3px;
+        }
+        .glass-navbar {
+            backdrop-filter: blur(12px);
+            background-color: rgba(92, 6, 18, 0.92);
+        }
+        .hero-diagonal {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+        .mandala-pattern {
+            background-image: radial-gradient(circle, rgba(245,158,11,0.03) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .border-gold-foil {
+            position: relative;
+        }
+        .border-gold-foil::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border: 2px solid transparent;
+            background: linear-gradient(135deg, #F59E0B, #D97706, #FFF5E0, #B45309) border-box;
+            -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: destination-out;
+            mask-composite: exclude;
+            border-radius: inherit;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-cream-50 font-sans text-charcoal-900 custom-scrollbar overflow-x-hidden">
+
+    <!-- Background Decoration -->
+    <div class="fixed inset-0 mandala-pattern pointer-events-none z-0 opacity-60"></div>
+
+    <!-- Sticky Navbar -->
+    <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 glass-navbar border-b border-saffron-600/20 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center space-x-2 group">
+                    <span class="text-2xl sm:text-3xl text-saffron-500 group-hover:text-saffron-100 transition-colors duration-300"><i class="fa-solid fa-crown animate-pulse-slow"></i></span>
+                    <span class="font-serif text-xl sm:text-2xl font-bold tracking-wider bg-gradient-to-r from-saffron-100 via-saffron-500 to-saffron-100 bg-clip-text text-transparent group-hover:brightness-110 transition-all duration-300">ShreeAaejiiSweets</span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                    <a href="#home" class="hover:text-saffron-500 transition-colors duration-300 py-2 border-b-2 border-transparent hover:border-saffron-500">Home</a>
+                    <a href="#specialities" class="hover:text-saffron-500 transition-colors duration-300 py-2 border-b-2 border-transparent hover:border-saffron-500">Specialities</a>
+                    <a href="#about" class="hover:text-saffron-500 transition-colors duration-300 py-2 border-b-2 border-transparent hover:border-saffron-500">Our Legacy</a>
+                    <a href="#contact" class="hover:text-saffron-500 transition-colors duration-300 py-2 border-b-2 border-transparent hover:border-saffron-500">Contact Us</a>
+                </nav>
+
+                <!-- Actions (Cart & CTA) -->
+                <div class="hidden sm:flex items-center space-x-6">
+                    <!-- Cart Indicator Trigger -->
+                    <button onclick="toggleCartDrawer(true)" class="relative p-2 text-white hover:text-saffron-500 transition-colors duration-300 focus:outline-none">
+                        <i class="fa-solid fa-bag-shopping text-xl"></i>
+                        <span id="cart-badge" class="absolute -top-1 -right-1 bg-saffron-500 text-maroon-900 text-xs font-bold w-5 h-5 flex items-center justify-center rounded-full border border-maroon-900 shadow-md transform scale-0 transition-transform duration-300">0</span>
+                    </button>
+                    <!-- Order Now Button -->
+                    <a href="#specialities" class="relative overflow-hidden group inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-gradient-to-r from-saffron-600 to-saffron-500 text-white font-medium text-sm tracking-wide shadow-md hover:shadow-saffron-500/20 hover:scale-105 transition-all duration-300">
+                        <span class="absolute inset-0 w-full h-full bg-white/10 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></span>
+                        <span class="relative flex items-center gap-2">Order Now <i class="fa-solid fa-arrow-right text-xs"></i></span>
+                    </a>
+                </div>
+
+                <!-- Mobile Header Right Actions (Hamburger & Cart) -->
+                <div class="flex items-center space-x-4 md:hidden">
+                    <button onclick="toggleCartDrawer(true)" class="relative p-2 text-white hover:text-saffron-500 transition-colors duration-300 focus:outline-none">
+                        <i class="fa-solid fa-bag-shopping text-xl"></i>
+                        <span id="cart-badge-mobile" class="absolute -top-1 -right-1 bg-saffron-500 text-maroon-900 text-xs font-bold w-5 h-5 flex items-center justify-center rounded-full border border-maroon-900 shadow-md transform scale-0 transition-transform duration-300">0</span>
+                    </button>
+                    
+                    <button id="mobile-menu-btn" class="p-2 text-white hover:text-saffron-500 transition-colors duration-300 focus:outline-none" aria-label="Toggle Mobile Menu">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden fixed inset-x-0 top-20 bg-maroon-950 border-b border-saffron-600/30 text-white shadow-2xl py-6 px-4 space-y-4 animate-fade-in-up">
+            <a href="#home" class="block px-4 py-2 hover:bg-maroon-900/50 rounded-lg hover:text-saffron-500 transition-colors duration-300">Home</a>
+            <a href="#specialities" class="block px-4 py-2 hover:bg-maroon-900/50 rounded-lg hover:text-saffron-500 transition-colors duration-300">Specialities</a>
+            <a href="#about" class="block px-4 py-2 hover:bg-maroon-900/50 rounded-lg hover:text-saffron-500 transition-colors duration-300">Our Legacy</a>
+            <a href="#contact" class="block px-4 py-2 hover:bg-maroon-900/50 rounded-lg hover:text-saffron-500 transition-colors duration-300">Contact Us</a>
+            <div class="pt-4 border-t border-maroon-900">
+                <a href="#specialities" class="w-full flex items-center justify-center py-3 rounded-full bg-gradient-to-r from-saffron-600 to-saffron-500 text-white font-medium text-sm tracking-wide shadow-md">
+                    Order Now &nbsp;<i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-28 md:pt-36 pb-20 overflow-hidden bg-maroon-950 text-white hero-diagonal z-10">
+        <!-- Ambient Glow -->
+        <div class="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-saffron-600/10 rounded-full filter blur-[100px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 w-96 h-96 bg-maroon-600/20 rounded-full filter blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+                <!-- Left Content -->
+                <div class="space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-saffron-600/15 border border-saffron-600/30 px-4 py-1.5 rounded-full text-saffron-500 text-xs font-semibold tracking-wider uppercase">
+                        <i class="fa-solid fa-award"></i>
+                        <span>100% Pure Ingredients & Hygienic Crafting</span>
+                    </div>
+                    
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-white">
+                        Bringing Royal <br>
+                        <span class="bg-gradient-to-r from-saffron-400 to-saffron-100 bg-clip-text text-transparent">Sweetness</span> to Your Celebrations
+                    </h1>
+                    
+                    <p class="text-cream-200 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Indulge in the finest range of premium Indian sweets, handcrafted using pure desi ghee, organic dry fruits, and time-honored family recipes. Made in state-of-the-art hygienic kitchens for your absolute safety and satisfaction.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#specialities" class="w-full sm:w-auto text-center px-8 py-3.5 rounded-full bg-gradient-to-r from-saffron-600 to-saffron-500 text-white font-semibold text-sm tracking-wide shadow-lg hover:shadow-saffron-500/30 hover:scale-105 transition-all duration-300">
+                            Explore Menu
+                        </a>
+                        <a href="#contact" class="w-full sm:w-auto text-center px-8 py-3.5 rounded-full border border-saffron-500/50 hover:bg-saffron-500/10 text-saffron-500 font-semibold text-sm tracking-wide transition-all duration-300 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-map-location-dot"></i> Locate Us
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-maroon-900/60 max-w-md mx-auto lg:mx-0">
+                        <div class="text-center lg:text-left">
+                            <h4 class="text-saffron-500 font-serif text-xl sm:text-2xl font-bold">100%</h4>
+                            <p class="text-xs text-cream-300">Pure Desi Ghee</p>
+                        </div>
+                        <div class="text-center lg:text-left border-x border-maroon-900/60 px-4">
+                            <h4 class="text-saffron-500 font-serif text-xl sm:text-2xl font-bold">Safe</h4>
+                            <p class="text-xs text-cream-300">Hygienic Kitchens</p>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <h4 class="text-saffron-500 font-serif text-xl sm:text-2xl font-bold">Legacy</h4>
+                            <p class="text-xs text-cream-300">Generations of Taste</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual Mockup -->
+                <div class="relative flex justify-center items-center lg:justify-end">
+                    <!-- Mandala Rotating Background -->
+                    <div class="absolute w-[300px] h-[300px] sm:w-[450px] sm:h-[450px] bg-gradient-to-r from-saffron-600/20 to-maroon-600/20 rounded-full blur-2xl animate-pulse-slow"></div>
+                    <div class="absolute w-[250px] h-[250px] sm:w-[380px] sm:h-[380px] border border-saffron-600/10 rounded-full border-dashed animate-spin-slow"></div>
+
+                    <!-- Main Image Frame with Gold Foil Border -->
+                    <div class="relative w-[280px] h-[280px] sm:w-[400px] sm:h-[400px] rounded-2xl overflow-hidden border-gold-foil shadow-2xl animate-float group z-10">
+                        <img src="images/hero_sweets.png" alt="Premium Indian Sweets Platter" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-maroon-950/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-left">
+                            <p class="text-saffron-400 font-serif text-xs tracking-wider uppercase font-semibold">Special Festive Assortment</p>
+                            <h3 class="text-white text-base sm:text-lg font-bold font-serif leading-tight">Royal Celebration Thali</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section id="specialities" class="py-24 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-saffron-600 font-bold text-xs tracking-widest uppercase block">Our Best Sellers</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-maroon-900 tracking-tight">The Crown Jewels of Mithai</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-saffron-500 to-transparent mx-auto"></div>
+                <p class="text-gray-600 text-sm sm:text-base font-light">
+                    Handpicked favorites prepared fresh every day using the highest quality ingredients. Pure indulgence in every bite.
+                </p>
+            </div>
+
+            <!-- 3-Card Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-cream-200 transform hover:-translate-y-2 flex flex-col justify-between">
+                    <div>
+                        <!-- Card Image -->
+                        <div class="relative overflow-hidden h-64 bg-cream-100">
+                            <img src="images/kaju_katli.png" alt="Shahi Kaju Katli" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            
+                            <!-- Category Badge -->
+                            <span class="absolute top-4 left-4 bg-maroon-900/90 text-saffron-100 text-xs font-semibold px-3 py-1 rounded-full border border-saffron-500/20 backdrop-blur-sm">Premium Dry Fruit</span>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-serif text-xl font-bold text-maroon-900">Shahi Kaju Katli</h3>
+                                <div class="flex items-center text-saffron-500 text-xs">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <span class="text-gray-500 ml-1.5 font-sans font-medium">5.0</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-500 text-xs leading-relaxed font-light">
+                                Melt-in-your-mouth cashew squares infused with rich organic saffron and finished with pure silver vark.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card Actions -->
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-cream-100">
+                        <span class="text-lg font-bold text-maroon-950">₹350 <span class="text-xs text-gray-500 font-normal">/ 250g</span></span>
+                        <button onclick="addToCart('kaju-katli', 'Shahi Kaju Katli', 350, 'images/kaju_katli.png')" class="flex items-center gap-2 bg-saffron-500 hover:bg-maroon-900 hover:text-white text-maroon-950 font-semibold text-xs px-4 py-2.5 rounded-full transition-all duration-300 shadow-sm hover:shadow-md">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-cream-200 transform hover:-translate-y-2 flex flex-col justify-between">
+                    <div>
+                        <!-- Card Image -->
+                        <div class="relative overflow-hidden h-64 bg-cream-100">
+                            <img src="images/motichoor_laddu.png" alt="Motichoor Laddu" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            
+                            <!-- Category Badge -->
+                            <span class="absolute top-4 left-4 bg-maroon-900/90 text-saffron-100 text-xs font-semibold px-3 py-1 rounded-full border border-saffron-500/20 backdrop-blur-sm">Pure Ghee Mithai</span>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-serif text-xl font-bold text-maroon-900">Motichoor Laddu</h3>
+                                <div class="flex items-center text-saffron-500 text-xs">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half-stroke"></i>
+                                    <span class="text-gray-500 ml-1.5 font-sans font-medium">4.9</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-500 text-xs leading-relaxed font-light">
+                                Tiny gram flour pearls fried in pure desi ghee, cardamom, and melon seeds, rolled into moist, golden spheres.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card Actions -->
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-cream-100">
+                        <span class="text-lg font-bold text-maroon-950">₹240 <span class="text-xs text-gray-500 font-normal">/ 250g</span></span>
+                        <button onclick="addToCart('motichoor-laddu', 'Motichoor Laddu', 240, 'images/motichoor_laddu.png')" class="flex items-center gap-2 bg-saffron-500 hover:bg-maroon-900 hover:text-white text-maroon-950 font-semibold text-xs px-4 py-2.5 rounded-full transition-all duration-300 shadow-sm hover:shadow-md">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-cream-200 transform hover:-translate-y-2 flex flex-col justify-between">
+                    <div>
+                        <!-- Card Image -->
+                        <div class="relative overflow-hidden h-64 bg-cream-100">
+                            <img src="images/premium_peda.png" alt="Premium Peda" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            
+                            <!-- Category Badge -->
+                            <span class="absolute top-4 left-4 bg-maroon-900/90 text-saffron-100 text-xs font-semibold px-3 py-1 rounded-full border border-saffron-500/20 backdrop-blur-sm">Traditional Khowa</span>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-6 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-serif text-xl font-bold text-maroon-900">Premium Peda</h3>
+                                <div class="flex items-center text-saffron-500 text-xs">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <span class="text-gray-500 ml-1.5 font-sans font-medium">4.8</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-500 text-xs leading-relaxed font-light">
+                                Authentically caramelized milk fudge flavored with saffron, freshly ground cardamom, and almond flakes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card Actions -->
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-cream-100">
+                        <span class="text-lg font-bold text-maroon-950">₹260 <span class="text-xs text-gray-500 font-normal">/ 250g</span></span>
+                        <button onclick="addToCart('premium-peda', 'Premium Peda', 260, 'images/premium_peda.png')" class="flex items-center gap-2 bg-saffron-500 hover:bg-maroon-900 hover:text-white text-maroon-950 font-semibold text-xs px-4 py-2.5 rounded-full transition-all duration-300 shadow-sm hover:shadow-md">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy / About Section -->
+    <section id="about" class="bg-maroon-950 py-24 text-white relative overflow-hidden z-10">
+        <!-- Gold Border Divider Top -->
+        <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-saffron-500 to-transparent"></div>
+        <div class="absolute bottom-1/2 left-10 w-[500px] h-[500px] bg-saffron-600/5 rounded-full filter blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Image Grid -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-4 relative">
+                    <div class="space-y-4">
+                        <div class="rounded-xl overflow-hidden border border-saffron-600/20 shadow-lg transform hover:scale-102 transition-transform duration-300">
+                            <img src="images/kaju_katli.png" alt="Legacy sweets craft" class="w-full h-48 object-cover">
+                        </div>
+                        <div class="bg-saffron-600/10 border border-saffron-500/20 p-6 rounded-xl text-center space-y-2">
+                            <span class="text-3xl text-saffron-400 block"><i class="fa-solid fa-leaf"></i></span>
+                            <h4 class="font-serif font-bold text-sm text-saffron-100">100% Organic Options</h4>
+                            <p class="text-xs text-cream-300 font-light">Organic jaggery and chemical-free sugars used.</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-8">
+                        <div class="bg-saffron-600/15 border border-saffron-500/20 p-6 rounded-xl text-center space-y-2">
+                            <span class="text-3xl text-saffron-400 block"><i class="fa-solid fa-cow"></i></span>
+                            <h4 class="font-serif font-bold text-sm text-saffron-100">Pure Desi Ghee</h4>
+                            <p class="text-xs text-cream-300 font-light">Sourced directly from verified organic dairy farms.</p>
+                        </div>
+                        <div class="rounded-xl overflow-hidden border border-saffron-600/20 shadow-lg transform hover:scale-102 transition-transform duration-300">
+                            <img src="images/premium_peda.png" alt="Legacy sweets preparation" class="w-full h-48 object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Content -->
+                <div class="lg:col-span-7 space-y-6 lg:pl-6 text-center lg:text-left">
+                    <span class="text-saffron-500 font-bold text-xs tracking-widest uppercase block">Our Legacy</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
+                        Crafting Purity & Sweet Traditions Since Generations
+                    </h2>
+                    <div class="w-24 h-0.5 bg-saffron-500 mx-auto lg:mx-0"></div>
+                    
+                    <p class="text-cream-200 text-sm sm:text-base leading-relaxed font-light">
+                        At ShreeAaejiiSweets, sweets are not just food; they are a medium of celebration, gratitude, and love. Established with a vision to preserve authentic royal Indian recipes, our mithais are prepared using the purest ingredients—creamy full-cream milk, finest pistachios, fresh cardamoms, and 100% pure organic cow ghee.
+                    </p>
+                    <p class="text-cream-200 text-sm sm:text-base leading-relaxed font-light">
+                        We prioritize absolute hygiene. Every sweet is prepared in a temperature-controlled sterile facility, adhering strictly to global standards of safety. We never use artificial colors, preservatives, or taste enhancers. When you share our sweets, you share premium purity.
+                    </p>
+
+                    <!-- Features Highlights -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-6 border-t border-maroon-900/60">
+                        <div class="space-y-2">
+                            <i class="fa-solid fa-temperature-arrow-up text-2xl text-saffron-500"></i>
+                            <h5 class="font-bold text-xs text-white">Sterile Processing</h5>
+                        </div>
+                        <div class="space-y-2">
+                            <i class="fa-solid fa-circle-check text-2xl text-saffron-500"></i>
+                            <h5 class="font-bold text-xs text-white">No Preservatives</h5>
+                        </div>
+                        <div class="space-y-2">
+                            <i class="fa-solid fa-truck-fast text-2xl text-saffron-500"></i>
+                            <h5 class="font-bold text-xs text-white">Fresh Daily Delivery</h5>
+                        </div>
+                        <div class="space-y-2">
+                            <i class="fa-solid fa-gift text-2xl text-saffron-500"></i>
+                            <h5 class="font-bold text-xs text-white">Festive Packing</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Testimonial Section -->
+    <section class="py-24 bg-cream-100 relative overflow-hidden z-10 border-b border-cream-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+            <span class="text-saffron-600 font-bold text-xs tracking-widest uppercase block">Testimonials</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-maroon-900 tracking-tight">Loved by Connoisseurs of Taste</h2>
+            <div class="w-16 h-1 bg-saffron-500 mx-auto"></div>
+
+            <div class="relative min-h-[220px] flex items-center justify-center">
+                <!-- Testimonial 1 -->
+                <div id="testimonial-1" class="testimonial-slide transition-opacity duration-500 space-y-4">
+                    <p class="text-gray-700 italic text-base sm:text-lg max-w-3xl mx-auto font-light">
+                        "The Kaju Katli from ShreeAaejiiSweets is a masterclass in texture. It's incredibly creamy, melts away instantly, and the hint of saffron is just perfect. Truly premium!"
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-maroon-900 font-bold">Rohan Singhania</h4>
+                        <p class="text-xs text-gray-500">Delhi, India</p>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div id="testimonial-2" class="testimonial-slide hidden transition-opacity duration-500 space-y-4">
+                    <p class="text-gray-700 italic text-base sm:text-lg max-w-3xl mx-auto font-light">
+                        "I ordered their Motichoor Laddus for a family wedding, and they stole the show. Every single guest praised the pure ghee flavor and how moist they were. Unmatched quality!"
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-maroon-900 font-bold">Ananya Sharma</h4>
+                        <p class="text-xs text-gray-500">Jaipur, India</p>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div id="testimonial-3" class="testimonial-slide hidden transition-opacity duration-500 space-y-4">
+                    <p class="text-gray-700 italic text-base sm:text-lg max-w-3xl mx-auto font-light">
+                        "Finding hygiene alongside authentic taste is hard. ShreeAaejiiSweets handles their preparation so neatly, and the packaging feels royal. Highly recommended for gifting!"
+                    </p>
+                    <div>
+                        <h4 class="font-serif text-maroon-900 font-bold">Dr. Vikram Aditya</h4>
+                        <p class="text-xs text-gray-500">Mumbai, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dots Controls -->
+            <div class="flex justify-center space-x-2.5 pt-4">
+                <button onclick="setTestimonial(1)" id="dot-1" class="w-3 h-3 rounded-full bg-saffron-500 transition-colors duration-300"></button>
+                <button onclick="setTestimonial(2)" id="dot-2" class="w-3 h-3 rounded-full bg-gray-300 hover:bg-saffron-300 transition-colors duration-300"></button>
+                <button onclick="setTestimonial(3)" id="dot-3" class="w-3 h-3 rounded-full bg-gray-300 hover:bg-saffron-300 transition-colors duration-300"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Store Locations -->
+    <section id="contact" class="py-24 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
+                <!-- Left Details -->
+                <div class="space-y-8 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <span class="text-saffron-600 font-bold text-xs tracking-widest uppercase block">Visit Us</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-maroon-900 tracking-tight">Our Premium Flagship Store</h2>
+                        <div class="w-20 h-1 bg-saffron-500"></div>
+                        <p class="text-gray-600 text-sm sm:text-base font-light">
+                            Come experience our visual counter, feel the traditional aroma, and sample our premium sweets at our main flagship sweet pavilion.
+                        </p>
+                    </div>
+
+                    <!-- Details Card -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 bg-cream-100 p-8 rounded-2xl border border-cream-200">
+                        <div class="space-y-2">
+                            <span class="text-saffron-600 text-lg"><i class="fa-solid fa-store"></i></span>
+                            <h4 class="font-serif text-maroon-900 font-bold text-sm">Store Timings</h4>
+                            <p class="text-xs text-gray-600 leading-normal">
+                                Open Daily<br>
+                                Monday to Sunday<br>
+                                8:00 AM – 10:00 PM
+                            </p>
+                        </div>
+                        <div class="space-y-2">
+                            <span class="text-saffron-600 text-lg"><i class="fa-solid fa-phone"></i></span>
+                            <h4 class="font-serif text-maroon-900 font-bold text-sm">Call / WhatsApp</h4>
+                            <p class="text-xs text-gray-600 leading-normal">
+                                +91 98765 43210<br>
+                                +91 291 2345678
+                            </p>
+                        </div>
+                        <div class="space-y-2 sm:col-span-2 border-t border-cream-300/50 pt-4">
+                            <span class="text-saffron-600 text-lg"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-serif text-maroon-900 font-bold text-sm">Address Details</h4>
+                            <p class="text-xs text-gray-600 leading-normal">
+                                Sojati Gate,<br>
+                                Bilara, Rajasthan, India
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Connect socially -->
+                    <div class="space-y-3">
+                        <h4 class="font-serif font-bold text-xs text-maroon-900 uppercase tracking-widest">Connect Digitally</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 rounded-full border border-maroon-900/10 flex items-center justify-center text-maroon-900 hover:bg-saffron-500 hover:text-white hover:border-saffron-500 transition-all duration-300"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-maroon-900/10 flex items-center justify-center text-maroon-900 hover:bg-saffron-500 hover:text-white hover:border-saffron-500 transition-all duration-300"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-maroon-900/10 flex items-center justify-center text-maroon-900 hover:bg-saffron-500 hover:text-white hover:border-saffron-500 transition-all duration-300"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-maroon-900/10 flex items-center justify-center text-maroon-900 hover:bg-saffron-500 hover:text-white hover:border-saffron-500 transition-all duration-300"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form / Interactive Map Placeholder -->
+                <div class="bg-cream-50 border border-cream-200 rounded-3xl p-8 shadow-inner flex flex-col justify-between">
+                    <h3 class="font-serif text-xl font-bold text-maroon-900 mb-6">Drop Us a Message or Inquire about Bulk Gifting</h3>
+                    
+                    <form id="contact-form" class="space-y-4" onsubmit="handleContactSubmit(event)">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-600 mb-1">Your Name</label>
+                            <input type="text" required class="w-full bg-white border border-cream-200 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-saffron-500 transition-all duration-300">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-600 mb-1">Phone Number</label>
+                            <input type="tel" required class="w-full bg-white border border-cream-200 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-saffron-500 transition-all duration-300">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-600 mb-1">Occasion / Gifting Purpose</label>
+                            <select class="w-full bg-white border border-cream-200 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-saffron-500 transition-all duration-300 text-gray-600">
+                                <option>Festival Gifting (Diwali, Holi etc.)</option>
+                                <option>Wedding Celebration</option>
+                                <option>Corporate Order</option>
+                                <option>Personal Sweet Consumption</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-600 mb-1">Special Requirements / Message</label>
+                            <textarea rows="3" class="w-full bg-white border border-cream-200 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-saffron-500 transition-all duration-300 resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 bg-maroon-900 hover:bg-maroon-950 text-white font-bold text-xs uppercase tracking-widest rounded-lg shadow-md transition-colors duration-300">
+                            Send Request <i class="fa-solid fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal-950 text-gray-400 py-12 border-t border-charcoal-900 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Branding column -->
+                <div class="md:col-span-2 space-y-4">
+                    <a href="#home" class="flex items-center space-x-2 group">
+                        <span class="text-xl text-saffron-500"><i class="fa-solid fa-crown"></i></span>
+                        <span class="font-serif text-xl font-bold tracking-wider text-white">ShreeAaejiiSweets</span>
+                    </a>
+                    <p class="text-xs leading-relaxed max-w-sm font-light">
+                        Premium Indian sweet makers, continuing a legacy of purity, exquisite flavor, and top-tier hygiene for all your life's sweet celebrations.
+                    </p>
+                </div>
+
+                <!-- Navigation Links Column -->
+                <div class="space-y-4">
+                    <h4 class="text-sm font-serif font-semibold text-white tracking-widest">Quick Navigation</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#home" class="hover:text-saffron-500 transition-colors duration-300">Home</a></li>
+                        <li><a href="#specialities" class="hover:text-saffron-500 transition-colors duration-300">Our Sweets Menu</a></li>
+                        <li><a href="#about" class="hover:text-saffron-500 transition-colors duration-300">Our Clean legacy</a></li>
+                        <li><a href="#contact" class="hover:text-saffron-500 transition-colors duration-300">Contact Details</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Column -->
+                <div class="space-y-4">
+                    <h4 class="text-sm font-serif font-semibold text-white tracking-widest">Festive Offers</h4>
+                    <p class="text-xs font-light">Join our list to receive priority ordering during peak festive times.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your Email" class="w-full bg-charcoal-900 border border-charcoal-800 rounded-l-lg px-3 py-1.5 text-xs text-white focus:outline-none focus:border-saffron-500">
+                        <button onclick="handleSubscribe()" class="bg-saffron-500 hover:bg-saffron-600 text-maroon-950 font-bold px-4 rounded-r-lg text-xs transition-colors duration-300"><i class="fa-solid fa-bell"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Credits Details -->
+            <div class="mt-12 pt-8 border-t border-charcoal-900 flex flex-col sm:flex-row items-center justify-between text-xs font-light">
+                <p>&copy; 2026 ShreeAaejiiSweets. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 sm:mt-0">
+                    <a href="#" class="hover:text-saffron-500 transition-colors duration-300">Hygienic Policies</a>
+                    <a href="#" class="hover:text-saffron-500 transition-colors duration-300">Shipping & Delivery</a>
+                    <a href="#" class="hover:text-saffron-500 transition-colors duration-300">Terms of Feast</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer Slider (Bonus premium functionality) -->
+    <div id="cart-drawer-backdrop" onclick="toggleCartDrawer(false)" class="fixed inset-0 bg-charcoal-950/60 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-300"></div>
+    <div id="cart-drawer" class="fixed top-0 right-0 h-full w-full sm:w-[450px] bg-cream-50 border-l border-cream-200 shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Header -->
+        <div class="p-6 bg-maroon-900 text-white flex items-center justify-between shadow-md">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-bag-shopping text-saffron-500 text-lg"></i>
+                <span class="font-serif text-lg font-bold tracking-wider">Your Sweet Basket</span>
+            </div>
+            <button onclick="toggleCartDrawer(false)" class="text-white/80 hover:text-saffron-500 text-xl transition-colors duration-300 focus:outline-none">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Scrollable Cart Content -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4 custom-scrollbar">
+            <!-- Dynamic items rendered via JS -->
+            <div class="flex flex-col items-center justify-center h-full text-center space-y-3 py-12 text-gray-400">
+                <span class="text-5xl"><i class="fa-solid fa-cookie-bite"></i></span>
+                <p class="font-serif text-maroon-900 font-bold">Your basket is feeling empty!</p>
+                <p class="text-xs font-light max-w-[200px] text-gray-500">Fill it with royal delicacies from our specialities grid.</p>
+            </div>
+        </div>
+
+        <!-- Sticky Cart Footer -->
+        <div id="cart-footer" class="p-6 bg-white border-t border-cream-200 space-y-4 hidden">
+            <div class="flex items-center justify-between text-sm">
+                <span class="text-gray-600">Subtotal:</span>
+                <span id="cart-subtotal" class="text-lg font-bold text-maroon-950">₹0</span>
+            </div>
+            <div class="bg-saffron-500/10 border border-saffron-500/30 p-3 rounded-lg text-[11px] text-saffron-800 flex gap-2">
+                <span class="text-sm"><i class="fa-solid fa-truck"></i></span>
+                <p>Eligible for **Free Premium Gift Box Wrapping** on all festive deliveries.</p>
+            </div>
+            <button onclick="openCheckoutModal()" class="w-full py-3 bg-gradient-to-r from-saffron-600 to-saffron-500 hover:from-saffron-700 hover:to-saffron-600 text-white font-bold text-xs uppercase tracking-widest rounded-xl transition-all duration-300 shadow-md flex items-center justify-center gap-2">
+                Proceed to Checkout <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Order Checkout Modal (Bonus interaction) -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div onclick="closeCheckoutModal()" class="absolute inset-0 bg-charcoal-950/70 backdrop-blur-sm"></div>
+        <div class="bg-white rounded-3xl w-full max-w-md overflow-hidden shadow-2xl relative z-10 border border-cream-200 transform scale-95 opacity-0 transition-all duration-300" id="checkout-modal-card">
+            <!-- Decorative top banner -->
+            <div class="h-2 bg-gradient-to-r from-saffron-500 via-maroon-900 to-saffron-500"></div>
+            <div class="p-8 text-center space-y-6">
+                <div class="w-16 h-16 bg-saffron-500/10 border border-saffron-500/30 rounded-full flex items-center justify-center text-saffron-600 text-2xl mx-auto">
+                    <i class="fa-solid fa-gift animate-bounce"></i>
+                </div>
+                
+                <div class="space-y-2">
+                    <h3 class="font-serif text-2xl font-bold text-maroon-900">Sweetness is on its Way!</h3>
+                    <p class="text-xs text-gray-500 font-light max-w-xs mx-auto">Please enter your delivery details. We will contact you immediately to coordinate packing and quick hand-off.</p>
+                </div>
+
+                <div class="space-y-3 text-left">
+                    <div>
+                        <label class="block text-[10px] font-semibold text-gray-600 mb-1 uppercase tracking-wider">Delivery Address</label>
+                        <input id="checkout-address" type="text" placeholder="e.g. House No, Flat, Street Address" class="w-full bg-cream-50 border border-cream-200 rounded-lg px-4 py-2 text-xs focus:outline-none focus:border-saffron-500">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-semibold text-gray-600 mb-1 uppercase tracking-wider">Special Gifting Message (Optional)</label>
+                        <input id="checkout-note" type="text" placeholder="e.g. Write a card message" class="w-full bg-cream-50 border border-cream-200 rounded-lg px-4 py-2 text-xs focus:outline-none focus:border-saffron-500">
+                    </div>
+                </div>
+
+                <div class="pt-2 flex gap-3">
+                    <button onclick="closeCheckoutModal()" class="flex-1 py-2.5 border border-maroon-900/10 hover:bg-gray-50 text-gray-600 rounded-lg text-xs font-semibold transition-colors duration-300">
+                        Go Back
+                    </button>
+                    <button onclick="confirmOrder()" class="flex-1 py-2.5 bg-maroon-900 hover:bg-maroon-950 text-white rounded-lg text-xs font-semibold transition-colors duration-300 shadow-md">
+                        Confirm Order
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification System (For add to cart feedback) -->
+    <div id="toast-container" class="fixed bottom-6 left-6 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" class="fixed bottom-6 right-6 z-40 bg-saffron-500 text-maroon-950 w-11 h-11 rounded-full shadow-lg border border-saffron-600/30 flex items-center justify-center opacity-0 pointer-events-none hover:bg-maroon-900 hover:text-white hover:border-maroon-900 hover:scale-110 transition-all duration-300">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript logic -->
+    <script>
+        // Sticky Navbar Effect on Scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            const scrollTopBtn = document.getElementById('scroll-top');
+            
+            if (window.scrollY > 40) {
+                navbar.classList.add('shadow-xl', 'py-1');
+                navbar.classList.remove('py-0');
+            } else {
+                navbar.classList.remove('shadow-xl', 'py-1');
+            }
+
+            if (window.scrollY > 500) {
+                scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                scrollTopBtn.classList.add('opacity-100', 'pointer-events-auto');
+            } else {
+                scrollTopBtn.classList.add('opacity-0', 'pointer-events-none');
+                scrollTopBtn.classList.remove('opacity-100', 'pointer-events-auto');
+            }
+        });
+
+        // Scroll to Top action
+        document.getElementById('scroll-top').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.className = 'fa-solid fa-bars text-2xl';
+            } else {
+                icon.className = 'fa-solid fa-xmark text-2xl';
+            }
+        });
+
+        // Close mobile menu on clicking any navigation link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.querySelector('i').className = 'fa-solid fa-bars text-2xl';
+            });
+        });
+
+        // Interactive Testimonials Slider
+        let currentTestimonialIndex = 1;
+        function setTestimonial(index) {
+            currentTestimonialIndex = index;
+            // Hide all slides
+            document.querySelectorAll('.testimonial-slide').forEach(slide => {
+                slide.classList.add('hidden');
+            });
+            // Show selected slide
+            document.getElementById(`testimonial-${index}`).classList.remove('hidden');
+
+            // Reset all dot indicators
+            for (let i = 1; i <= 3; i++) {
+                const dot = document.getElementById(`dot-${i}`);
+                if (i === index) {
+                    dot.className = "w-3 h-3 rounded-full bg-saffron-500 transition-colors duration-300";
+                } else {
+                    dot.className = "w-3 h-3 rounded-full bg-gray-300 hover:bg-saffron-300 transition-colors duration-300";
+                }
+            }
+        }
+
+        // Auto transition testimonials
+        setInterval(() => {
+            currentTestimonialIndex = currentTestimonialIndex >= 3 ? 1 : currentTestimonialIndex + 1;
+            setTestimonial(currentTestimonialIndex);
+        }, 8000);
+
+
+        // ---------------- CART STATE & DRAWERS LOGIC ---------------- //
+        let cart = [];
+
+        function toggleCartDrawer(isOpen) {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-drawer-backdrop');
+
+            if (isOpen) {
+                backdrop.classList.remove('hidden');
+                // Allow layout pass for animation
+                setTimeout(() => backdrop.classList.add('opacity-100'), 10);
+                drawer.classList.remove('translate-x-full');
+            } else {
+                backdrop.classList.remove('opacity-100');
+                drawer.classList.add('translate-x-full');
+                setTimeout(() => backdrop.classList.add('hidden'), 300);
+            }
+        }
+
+        function updateCartBadge() {
+            const totalQuantity = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const badge = document.getElementById('cart-badge');
+            const badgeMobile = document.getElementById('cart-badge-mobile');
+
+            if (totalQuantity > 0) {
+                badge.innerText = totalQuantity;
+                badge.classList.remove('scale-0');
+                badge.classList.add('scale-100');
+
+                badgeMobile.innerText = totalQuantity;
+                badgeMobile.classList.remove('scale-0');
+                badgeMobile.classList.add('scale-100');
+            } else {
+                badge.classList.remove('scale-100');
+                badge.classList.add('scale-0');
+
+                badgeMobile.classList.remove('scale-100');
+                badgeMobile.classList.add('scale-0');
+            }
+        }
+
+        function addToCart(id, name, price, img) {
+            const existingItem = cart.find(item => item.id === id);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ id, name, price, img, quantity: 1 });
+            }
+
+            updateCartBadge();
+            renderCartItems();
+            showToast(`${name} added to your basket!`);
+        }
+
+        function modifyQuantity(id, change) {
+            const item = cart.find(item => item.id === id);
+            if (!item) return;
+
+            item.quantity += change;
+
+            if (item.quantity <= 0) {
+                cart = cart.filter(item => item.id !== id);
+            }
+
+            updateCartBadge();
+            renderCartItems();
+        }
+
+        function renderCartItems() {
+            const container = document.getElementById('cart-items-container');
+            const footer = document.getElementById('cart-footer');
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="flex flex-col items-center justify-center h-full text-center space-y-3 py-12 text-gray-400">
+                        <span class="text-5xl"><i class="fa-solid fa-cookie-bite animate-pulse-slow"></i></span>
+                        <p class="font-serif text-maroon-900 font-bold">Your basket is feeling empty!</p>
+                        <p class="text-xs font-light max-w-[200px] text-gray-500">Fill it with royal delicacies from our specialities grid.</p>
+                    </div>
+                `;
+                footer.classList.add('hidden');
+                return;
+            }
+
+            footer.classList.remove('hidden');
+            let itemsHtml = '';
+            let subtotal = 0;
+
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+
+                itemsHtml += `
+                    <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-cream-200 shadow-sm transition-all duration-300">
+                        <!-- Product Thumb -->
+                        <div class="w-16 h-16 rounded-lg overflow-hidden border border-cream-300 bg-cream-100 flex-shrink-0">
+                            <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Product info -->
+                        <div class="flex-1 space-y-1">
+                            <h4 class="font-serif text-sm font-bold text-maroon-900">${item.name}</h4>
+                            <p class="text-xs text-gray-500">₹${item.price} / 250g</p>
+                            <div class="flex items-center justify-between pt-1">
+                                <!-- Price Subtotal -->
+                                <span class="text-xs font-bold text-gray-700">₹${itemTotal}</span>
+                                
+                                <!-- Quantity Controls -->
+                                <div class="flex items-center border border-cream-300 rounded-full overflow-hidden bg-cream-50">
+                                    <button onclick="modifyQuantity('${item.id}', -1)" class="w-6 h-6 flex items-center justify-center text-[10px] text-gray-600 hover:bg-cream-200 transition-colors"><i class="fa-solid fa-minus"></i></button>
+                                    <span class="px-2 text-xs font-bold text-gray-800">${item.quantity}</span>
+                                    <button onclick="modifyQuantity('${item.id}', 1)" class="w-6 h-6 flex items-center justify-center text-[10px] text-gray-600 hover:bg-cream-200 transition-colors"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = itemsHtml;
+            document.getElementById('cart-subtotal').innerText = `₹${subtotal}`;
+        }
+
+        // Checkout Modal Actions
+        function openCheckoutModal() {
+            toggleCartDrawer(false);
+            const modal = document.getElementById('checkout-modal');
+            const card = document.getElementById('checkout-modal-card');
+
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                card.classList.remove('scale-95', 'opacity-0');
+                card.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        function closeCheckoutModal() {
+            const modal = document.getElementById('checkout-modal');
+            const card = document.getElementById('checkout-modal-card');
+
+            card.classList.remove('scale-100', 'opacity-100');
+            card.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        function confirmOrder() {
+            const addressInput = document.getElementById('checkout-address');
+            if (!addressInput.value.trim()) {
+                alert('Please enter a delivery address for checkout.');
+                return;
+            }
+
+            // Success Order Flow
+            closeCheckoutModal();
+            cart = [];
+            updateCartBadge();
+            renderCartItems();
+            
+            showToast('Order received! Our sweet experts will contact you soon.', 'success');
+        }
+
+        // Form Submission
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            form.reset();
+            showToast('Thank you! Inquiry received successfully.', 'success');
+        }
+
+        // Subscribe action
+        function handleSubscribe() {
+            showToast('Subscribed! You will receive updates about festive launch events.', 'success');
+        }
+
+        // Toast Helper
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            
+            toast.className = `flex items-center gap-3 px-5 py-3 rounded-xl shadow-xl border text-xs font-semibold text-white pointer-events-auto transform translate-y-4 opacity-0 transition-all duration-300 ${
+                type === 'success' 
+                    ? 'bg-maroon-900 border-saffron-500/20' 
+                    : 'bg-saffron-600 border-white/10'
+            }`;
+
+            const icon = type === 'success' ? 'fa-circle-check' : 'fa-circle-info';
+            toast.innerHTML = `<i class="fa-solid ${icon} text-sm"></i> <span>${message}</span>`;
+            
+            container.appendChild(toast);
+
+            // Trigger Animation
+            setTimeout(() => {
+                toast.classList.remove('translate-y-4', 'opacity-0');
+            }, 10);
+
+            // Remove Toast
+            setTimeout(() => {
+                toast.classList.add('translate-y-4', 'opacity-0');
+                setTimeout(() => {
+                    toast.remove();
+                }, 300);
+            }, 4000);
+        }
+    </script>
+</body>
+</html>
